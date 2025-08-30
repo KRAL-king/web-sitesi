@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tarayıcıda görünecek sekmenin adı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TEKNOLOJİ BAĞIMLILIĞI</h1>
+    <p>
+        Teknoloji bağımlılığı, kişinin teknoloji kullanımını kontrol edememesi ve bu durumun günlük yaşamını olumsuz etkilemesi durumudur. Bu bağımlılık, özellikle internet, sosyal medya, video oyunları ve mobil cihazlar gibi teknolojik araçların aşırı kullanımıyla ilişkilidir. Teknoloji bağımlılığı, kişinin sosyal ilişkilerini, iş veya okul performansını ve genel yaşam kalitesini olumsuz etkileyebilir. Bu durum, kişinin teknolojiye olan ihtiyacını artırabilir ve fiziksel ve psikolojik sağlık sorunlarına yol açabilir.</p>
+    ...
+<h2>Teknoloji Bağımlılığını Engelleme Yolları</h2>
+<ul>
+    <li>Kullanım süresini sınırlandırmak</li>
+    <li>Dijital detoks yapmak</li>
+    <li>Alternatif aktiviteler geliştirmek</li>
+    <li>Aile ve arkadaşlarla vakit geçirmek</li>
+    <li>Teknoloji kullanımını izlemek</li>
+    <li>Gerekirse profesyonel destek almak</li>
+</ul>
+     <img src="https://w7.pngwing.com/pngs/212/322/png-transparent-man-playing-in-desktop-computer-computer-addiction-internet-addiction-disorder-video-game-addiction-play-game-boy-game-painted-hand-thumbnail.png" alt="Image1">
+</body>
+</html>
